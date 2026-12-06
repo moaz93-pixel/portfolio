@@ -181,7 +181,7 @@ export const projects: Project[] = [
       'Atoms UI is a personal component library — buttons, inputs, toggles, cards and modals — each documented with usage examples and accessibility notes.',
     category: 'UI / Landing Pages',
     tech: ['CSS3', 'Sass', 'Accessibility'],
-    image: '/projects/components.png',
+    image: 'lib/Screenshot 2026-12-06 211750.png',
     liveUrl: 'https://example.com',
     sourceUrl: 'https://github.com/your-username/atoms-ui',
   },
