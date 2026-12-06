@@ -115,7 +115,7 @@ export const projects: Project[] = [
       'Task Pro is a simple and smart task management app designed to help you organize your daily to-do lists, manage projects, and boost your productivity effortlessly..',
     category: 'Web Apps',
     tech: ['HTML5', 'CSS3', 'JavaScript', 'react'],
-    image: '/projects/taskboard.png',
+    image: '/lib/Screenshot 2026-12-06 211750.png',
     liveUrl: 'https://task-ok0uh6zqi-moaz-waleed.vercel.app/',
     highlights: [
       'Keyboard-accessible drag and drop',
