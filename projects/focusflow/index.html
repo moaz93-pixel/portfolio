@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>FocusFlow</title><link rel="stylesheet" href="style.css"></head>
+<body data-mode="normal">
+  <header>
+    <a href="../../index.html#projects">Back to portfolio</a>
+    <h1>FocusFlow</h1>
+    <div class="modes" id="modes" role="group" aria-label="Work mode">
+      <button data-mode="normal" aria-pressed="true">Normal mode</button>
+      <button data-mode="high" aria-pressed="false">High mode</button>
+      <button data-mode="low" aria-pressed="false">Low mode</button>
+    </div>
+    <p id="modeHint"></p>
+  </header>
+  <div id="alert" role="alert" hidden><span></span><button type="button">Got it</button></div>
+  <main>
+    <section class="card timer">
+      <div class="sessions"><button id="focusBtn"></button><button id="breakBtn"></button></div>
+      <div class="ring" id="ring"><span id="time"></span></div>
+      <p id="current" aria-live="polite">Pick a task to focus on</p>
+      <div class="row"><button id="start" class="primary">Start</button><button id="reset">Reset</button></div>
+      <dl>
+        <div><dt>Tasks done</dt><dd id="statDone">0</dd></div>
+        <div><dt>Focus minutes today</dt><dd id="statMin">0</dd></div>
+        <div><dt>Overdue</dt><dd id="statLate">0</dd></div>
+      </dl>
+    </section>
+    <section class="card">
+      <h2>My tasks</h2>
+      <form id="form">
+        <input id="input" class="full" placeholder="What do you need to do?" aria-label="Task" maxlength="80" required>
+        <label>Priority <select id="priority"><option value="high">High</option><option value="medium" selected>Medium</option><option value="low">Low</option></select></label>
+        <label>When will you do it? <input id="when" type="datetime-local"></label>
+        <label class="check"><input id="deep" type="checkbox"> Needs deep focus</label>
+        <button class="primary">Add task</button>
+      </form>
+      <label class="check filter"><input id="onlyDeep" type="checkbox"> Show deep focus tasks only</label>
+      <ul id="list"></ul>
+      <p id="summary"></p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

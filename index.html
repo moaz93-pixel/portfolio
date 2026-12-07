@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moaz Waleed | Frontend Developer</title>
+  <meta name="description" content="Portfolio of Moaz Waleed, a frontend developer building responsive, interactive web interfaces.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#home">Moaz Waleed</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Moaz<br>Waleed</h1>
+        <p class="role">Frontend developer</p>
+        <p class="lead">I turn ideas into fast, responsive interfaces that people enjoy using.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">See my projects</a>
+          <a class="btn btn-ghost" href="#contact">Contact me</a>
+          <a class="btn btn-ghost" id="cvLink" hidden download>Download CV</a>
+        </div>
+      </div>
+
+      <div class="playground" aria-label="Live CSS playground">
+        <div class="stage">
+          <div class="demo" id="demo">
+            <strong>Try me</strong>
+            <span>Move the controls and watch the CSS change.</span>
+          </div>
+        </div>
+        <div class="controls">
+          <label>Corners <input type="range" id="radius" min="0" max="60" value="24"></label>
+          <label>Tilt <input type="range" id="tilt" min="-15" max="15" value="-6"></label>
+          <div class="swatches" role="group" aria-label="Card color">
+            <button style="--c:#ffd84d" data-color="#ffd84d" aria-label="Yellow" aria-pressed="true"></button>
+            <button style="--c:#ff9ec4" data-color="#ff9ec4" aria-label="Pink" aria-pressed="false"></button>
+            <button style="--c:#7ef0c8" data-color="#7ef0c8" aria-label="Mint" aria-pressed="false"></button>
+            <button style="--c:#ffffff" data-color="#ffffff" aria-label="White" aria-pressed="false"></button>
+          </div>
+        </div>
+        <pre><code id="code"></code></pre>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div class="id-card">
+          <div class="avatar" id="avatar">MW</div>
+          <strong>Moaz Waleed</strong>
+          <span>Frontend developer</span>
+          <i class="chip c1" aria-hidden="true">&lt;HTML&gt;</i>
+          <i class="chip c2" aria-hidden="true">{ CSS }</i>
+          <i class="chip c3" aria-hidden="true">JS ()</i>
+        </div>
+        <div>
+          <p class="big">Hi, I'm Moaz. I build websites that look great and feel easy to use.</p>
+          <div class="tabs" id="tabs" role="group" aria-label="More about me">
+            <button data-tab="who" aria-pressed="true">Who I am</button>
+            <button data-tab="build" aria-pressed="false">What I build</button>
+            <button data-tab="care" aria-pressed="false">What I care about</button>
+          </div>
+          <div class="panel" aria-live="polite">
+            <p data-panel="who">A frontend developer who enjoys turning an idea into something you can click, tap and play with.</p>
+            <p data-panel="build" hidden>Responsive websites, useful web apps and small games, using HTML, CSS and JavaScript.</p>
+            <p data-panel="care" hidden>Clear design, fast loading and pages that work with a mouse, a finger or a keyboard.</p>
+          </div>
+          <ul class="facts">
+            <li><b>3</b> live projects</li>
+            <li><b>4</b> game worlds</li>
+            <li><b>3</b> focus modes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <h2>Skills</h2>
+
+      <h3>What I do best</h3>
+      <div class="best">
+        <article><span aria-hidden="true">📱</span><h4>Responsive layouts</h4><p>Pages that feel right on a phone, a tablet and a wide screen.</p></article>
+        <article><span aria-hidden="true">🎨</span><h4>Eye-catching interfaces</h4><p>Color, spacing and motion that make a page clear and memorable.</p></article>
+        <article><span aria-hidden="true">⚡</span><h4>Interactive features</h4><p>Timers, games and drawing tools built with plain JavaScript.</p></article>
+      </div>
+
+      <h3>My toolbox</h3>
+      <div class="filters" id="filters" role="group" aria-label="Filter skills by level">
+        <button data-level="all" aria-pressed="true">All</button>
+        <button data-level="pro" aria-pressed="false">Professional</button>
+        <button data-level="advanced" aria-pressed="false">Advanced</button>
+        <button data-level="learning" aria-pressed="false">Learning now</button>
+      </div>
+      <ul class="tiles" id="tiles"></ul>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <article class="project">
+        <a class="shot" href="projects/focusflow/index.html"><img src="assets/focusflow.png" alt="FocusFlow app screen"></a>
+        <div>
+          <h3>FocusFlow</h3>
+          <p>A time management app: set priorities, schedule your tasks and switch between High and Low modes to match your energy, with a focus timer and reminders.</p>
+          <p class="tags">HTML, CSS, JavaScript, Local Storage</p>
+          <a class="btn btn-dark" href="projects/focusflow/index.html">Open FocusFlow</a>
+        </div>
+      </article>
+      <article class="project">
+        <a class="shot" href="projects/snake/index.html"><img src="assets/snake.png" alt="Snake Worlds game screen"></a>
+        <div>
+          <h3>Snake Worlds</h3>
+          <p>Snake across four worlds: Neon, Forest, Desert and Ice. Pick a difficulty, dodge obstacles, catch gold stars and beat your best score.</p>
+          <p class="tags">JavaScript, Canvas, Game loop</p>
+          <a class="btn btn-dark" href="projects/snake/index.html">Play Snake Worlds</a>
+        </div>
+      </article>
+      <article class="project">
+        <a class="shot" href="projects/pixelart/index.html"><img src="assets/pixelart.png" alt="Pixel Art Studio screen"></a>
+        <div>
+          <h3>Pixel Art Studio</h3>
+          <p>Draw your own pixel art with a click. Mirror your strokes, fill areas, undo mistakes and download the result as an image.</p>
+          <p class="tags">JavaScript, Canvas, Pointer events</p>
+          <a class="btn btn-dark" href="projects/pixelart/index.html">Open Pixel Art Studio</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="process" class="section process">
+      <h2>How I work</h2>
+      <p class="how">Click the front card to move along the chain.</p>
+      <ol class="chain" id="chain">
+        <li class="step"><span class="num" aria-hidden="true">1</span>
+          <div class="body"><h3>Understand</h3><p>Learn who will use it and what they need to get done.</p><p class="get">You get: a clear list of goals.</p></div></li>
+        <li class="step"><span class="num" aria-hidden="true">2</span>
+          <div class="body"><h3>Design</h3><p>Sketch the layout, starting with the smallest screen.</p><p class="get">You get: a plan you can see before any code.</p></div></li>
+        <li class="step"><span class="num" aria-hidden="true">3</span>
+          <div class="body"><h3>Build</h3><p>Write clean, reusable code in small, testable steps.</p><p class="get">You get: a working version you can try.</p></div></li>
+        <li class="step"><span class="num" aria-hidden="true">4</span>
+          <div class="body"><h3>Polish</h3><p>Test on real devices, fix the rough edges and ship.</p><p class="get">You get: a finished site, ready to share.</p></div></li>
+      </ol>
+      <div class="chain-nav">
+        <button class="btn btn-ghost-dark" id="prevStep">Back</button>
+        <div class="links" id="links"></div>
+        <button class="btn btn-dark" id="nextStep">Next step</button>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div>
+        <h2>Let's work together</h2>
+        <p>Have a project or a role in mind? Write your message and send it with Gmail.</p>
+        <a class="btn btn-primary gmail-direct" id="gmailDirect" href="#contactForm">Get in touch</a>
+        <ul id="socials"></ul>
+      </div>
+      <form id="contactForm">
+        <label>Name <input name="name" required autocomplete="name"></label>
+        <label>Email <input name="email" type="email" required autocomplete="email"></label>
+        <label>Message <textarea name="message" rows="5" required></textarea></label>
+        <button class="btn btn-primary">Send with Gmail</button>
+        <p id="formStatus" role="status"></p>
+        <a id="mailFallback" hidden>Use another email app instead</a>
+      </form>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Moaz Waleed</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
